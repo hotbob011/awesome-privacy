@@ -1953,6 +1953,12 @@ categories:
             A tool from Netcraft, for analysing what any given website is running, where it's located and information about its
             host, registrar, IP and SSL certificates.
 
+        - name: Mockaddress
+          url: https://mockaddress.com/en/
+         description: |
+           High-quality realistic address generator for multiple regions (USA with tax-free states, Hong Kong, Taiwan, Japan etc.). 
+           Helps with privacy-friendly registrations such as Apple ID and AI services. Open source.
+
       wordOfWarning: >
         Browsers are inherently insecure, be careful when uploading, or entering personal details.
 
